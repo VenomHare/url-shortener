@@ -115,7 +115,7 @@ authRouter.post("/signin", async (req, res) => {
             email,
             password
         });
-
+        console.log(data, error);
         if (error) {
             res.status(400).json({
                 error: error.message
